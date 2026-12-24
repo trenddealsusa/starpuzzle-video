@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-24",
-  "set": 39,
+  "date": "2026-12-25",
+  "set": 40,
   "puzzles": {
     "anime": {
-      "easy": 38,
-      "hard": 38,
-      "medium": 38
+      "easy": 39,
+      "hard": 39,
+      "medium": 39
     },
     "drama": {
-      "easy": 38,
-      "hard": 38,
-      "medium": 38
+      "easy": 39,
+      "hard": 39,
+      "medium": 39
     },
     "movie": {
-      "easy": 38,
-      "hard": 38,
-      "medium": 38
+      "easy": 3,
+      "hard": 1,
+      "medium": 39
     }
   }
 }
